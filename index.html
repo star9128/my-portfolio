@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    font-family: Arial;
+    scroll-behavior:smooth;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    background:#111;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Home */
+#home{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right, #4facfe, #00f2fe);
+    color:white;
+    text-align:center;
+}
+
+/* Sections */
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+#about{background:#f4f4f4;}
+#skills{background:#ddd;}
+#education{background:#eee;}
+#projects{background:#ccc;}
+#contact{background:#bbb;}
+
+/* Cards */
+.box{
+    background:white;
+    padding:20px;
+    margin:10px;
+    display:inline-block;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<h2>My Portfolio</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Home -->
+<section id="home">
+    <div class="home-content">
+        <h1>Hi, I'm Kayanat Parween</h1>
+        <h3>Polytechnic CSE Student</h3>
+        <p>I am a passionate learner who loves coding, web development and creating simple projects.</p>
+
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="card">
+        <p>
+            “I am a polytechnic student in Computer Science Engineering with a strong interest in programming and technology. I enjoy learning new concepts like coding, software development, and problem-solving. I am hardworking, curious, and always ready to improve my skills".
+        </p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C Programming</div>
+        <div class="skill">Pythhon Programming</div>
+        <div class="skill">Java Programming</div>
+    </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="card">
+    <h3>Diploma in CSE</h3>
+    <p>Government Polytechnic Muzaffarpur</p>
+    <p>2024 - 2027 (Running)</p>
+  </div>
+
+  <div class="card">
+    <h3>10th</h3>
+    <p>B.U.V. Saraye Sayed Ali</p>
+    <p>Year: 2023</p>
+  </div>
+</section>
+<!-- Projects -->
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="box">
+Simple Calculator (in c / Python)
+</div>
+
+<div class="box">
+Basic Website(HTML / CSS)
+</div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Email: kayanatparween22@gmail.com</p>
+<p>Phone: 924154240</p>
+</section>
+
+</body>
+</html>
